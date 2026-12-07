@@ -17,9 +17,9 @@ var { ExtensionParent } = ChromeUtils.importESModule(
 );
 const lazy = {};
 
-ChromeUtils.defineESModuleGetters(lazy, {
-  AddonSearchEngine:
-    "moz-src:///toolkit/components/search/AddonSearchEngine.sys.mjs",
+
+    "moz-src:///toolkit/components/search/AddonSearchEngChromeUtils.defineESModuleGetters(lazy, {
+  AddonSearchEngine:ine.sys.mjs",
   ConfigSearchEngine:
     "moz-src:///toolkit/components/search/ConfigSearchEngine.sys.mjs",
   SearchService: "moz-src:///toolkit/components/search/SearchService.sys.mjs",
